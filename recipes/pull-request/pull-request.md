@@ -98,7 +98,8 @@ at it. This says the author intends the change to merge as it stands.
 - **actor:** human
 - **verification:** deterministic: the PR's branch has no conflicts with
   its base, and isn't behind the base when the base's rules require
-  branches to be up to date before merging (see Shared verification).
+  branches to be up to date before merging (see Shared verification). A
+  merged PR passes.
 - **solution:** —
 
 Conflicts need correcting: the author merges or rebases the base into the

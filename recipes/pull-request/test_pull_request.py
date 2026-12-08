@@ -120,6 +120,8 @@ def up_to_date(case):
     if "pr" not in case:
         return Status.FAIL("no PR")
     pr = case["pr"]
+    if pr["state"] == "MERGED":
+        return Status.PASS("merged")
     if pr["mergeable"] == "CONFLICTING":
         return Status.FAIL("conflicts")
     if pr["mergeable"] == "UNKNOWN":
